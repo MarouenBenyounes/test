@@ -1,3 +1,5 @@
+
+
 package edu.zoomanagementcs2026.entities;
 public class Animal {
     protected String family;
